@@ -2,3 +2,7 @@ allowBuilds:
   sharp: true
   unrs-resolver: false
 saveExact: true
+# exceljs pins unzipper 0.10, with a Zip Slip advisory (GHSA-2756-j7rr-9464).
+# Remove it when exceljs updates the dependency
+overrides:
+  exceljs>unzipper: 0.12.5

@@ -33,8 +33,8 @@ defined, for example the score's factors and weights.
 
 ## Commands
 
-Use pnpm **12.18.0** (`packageManager`) with Node ≥ 26.13.0. If the machine's
-global pnpm is older, prefix `npx -y pnpm@12.18.0`.
+Use pnpm **12.27.0** (`packageManager`) with Node ≥ 26.13.0. If the machine's
+global pnpm is older, prefix `npx -y pnpm@12.27.0`.
 
 ```bash
 pnpm dev              # development server (localhost:3000)
@@ -168,7 +168,8 @@ file. Queries and services carry `import "server-only"`.
   returns the `.xlsx`, the `.csv` or the `.pdf`. `exceljs` is only imported
   from `src/features/exports/workbook/`, and `pdfmake`, `html-to-pdfmake` and
   `jsdom` only from `src/features/exports/pdf/`; never from a client
-  component. `pdfmake` is in `serverExternalPackages` (`next.config.ts`).
+  component. `pdfmake` and `exceljs` are in `serverExternalPackages`
+  (`next.config.ts`).
   Reads come in through `exports/queries.ts` (`loadExportData`) and live per
   section: `movement-export-queries.ts` (the shared part),
   `personal-export-queries.ts`, `debt-export-queries.ts` and

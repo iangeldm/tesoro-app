@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Dependencies updated**, only to versions published at least 7 days ago, as in Dependabot: Next.js 16.5, Motion 15, Recharts 3.11, Sentry 11.23, supabase-js 2.120, ESLint 10.16, Prettier 3.10, Playwright 1.65.2 and the rest of minor and patch versions. pnpm goes up to 12.27.0. TypeScript stays on 6.0 because `typescript-eslint` doesn't support 7 yet.
+
+### Security
+
+- `unzipper` (a dependency of `exceljs`) is overridden to 0.12.5, which fixes a Zip Slip advisory (GHSA-2756-j7rr-9464). `exceljs` is no longer bundled (`serverExternalPackages`), because the new `unzipper` has an optional import the bundler can't resolve.
+
 ## [1.1.0] — 2026-11-29
 
 Closes the 1.0 launch (SPEC 60): end-to-end tests on every PR against a local Supabase, production errors in Sentry without financial data, and visit analytics on the public pages, with the privacy policy updated to match.

@@ -18,7 +18,9 @@ const nextConfig: NextConfig = {
   },
   // PDF reports (SPEC 33): bundled, pdfkit (a pdfmake dependency) loses its
   // internal `#standard-fonts/*` imports. jsdom is already external
-  serverExternalPackages: ["pdfmake"],
+  // exceljs: its unzipper dependency has an optional `require` of an AWS SDK
+  // that isn't installed, and the bundler fails to resolve it
+  serverExternalPackages: ["pdfmake", "exceljs"],
   experimental: {
     serverActions: {
       // Importing movements (SPEC 08) sends up to 2,000 mapped rows, which

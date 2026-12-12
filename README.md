@@ -66,7 +66,7 @@ charts with [Recharts](https://recharts.org/) and validation with
 Requirements:
 
 - **Node.js** ≥ 26.13.0
-- **pnpm** 12.18.0 (pinned by the repo via `packageManager`)
+- **pnpm** 12.27.0 (pinned by the repo via `packageManager`)
 - A [Supabase](https://supabase.com/dashboard) project (free)
 
 ```bash
