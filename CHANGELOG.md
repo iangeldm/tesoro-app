@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- **"Developed by Verlun" signature** (`src/components/brand/verlun-signature.tsx`) as the last row of the public footer, with the official logo as paths, and the same signature in the README.
+- **"Developed by Verlun" signature** (`src/components/brand/verlun-signature.tsx`) in the public footer, on the left under the logo, with the official logo as paths, and the same signature in the README.
 - `SITE.company` and an `Organization` JSON-LD (`#publisher`) for Verlun, which publishes Tesoro.
 
 ### Changed

@@ -85,6 +85,7 @@ export function SiteFooter() {
           <p className="max-w-xs text-sm text-muted-foreground">
             {SITE.info.slogan}
           </p>
+          <VerlunSignature />
         </div>
 
         <div className="flex flex-col gap-3">
@@ -121,8 +122,6 @@ export function SiteFooter() {
           <p>{SITE.company.location}</p>
         </div>
       </div>
-
-      <VerlunSignature />
     </footer>
   )
 }
