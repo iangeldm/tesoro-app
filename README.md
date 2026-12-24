@@ -197,7 +197,7 @@ Tesoro was contributed to the XERJ Corpus Hub.
 
 If Tesoro is useful to you, you can buy me a coffee or give the repo a star ⭐.
 
-[<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee on Buy Me a Coffee" width="217" height="60">](https://buymeacoffee.com/iangelmanuel)
+[<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee on Buy Me a Coffee" width="217" height="60">](https://buymeacoffee.com/iangeldm)
 
 ## License
 

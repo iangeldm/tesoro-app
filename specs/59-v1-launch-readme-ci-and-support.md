@@ -53,7 +53,7 @@ Estructura, en este orden:
 
    más una línea en español que explica que Tesoro sirvió como contribución al XERJ Corpus Hub.
 
-9. **Apoya el proyecto**: el botón oficial de Buy Me a Coffee (imagen de `img.buymeacoffee.com` o `cdn.buymeacoffee.com`, enlazada a `https://buymeacoffee.com/iangelmanuel`) y la estrella.
+9. **Apoya el proyecto**: el botón oficial de Buy Me a Coffee (imagen de `img.buymeacoffee.com` o `cdn.buymeacoffee.com`, enlazada a `https://buymeacoffee.com/iangeldm`) y la estrella.
 10. **Licencia**: el texto actual (MIT, conservar el aviso de copyright).
 11. **Autor**: el bloque actual.
 12. Pie centrado: estrella y "Hecho por Angel DM".
@@ -71,9 +71,9 @@ Estructura, en este orden:
 
 ### 5. Buy Me a Coffee
 
-- **`SITE.support`** nuevo en `src/config/site.ts`: `{ buyMeACoffee: "https://buymeacoffee.com/iangelmanuel" }`. No va en `SITE.social`, porque `SITE.social` alimenta el `sameAs` del JSON-LD (`buildAuthorSchema`) y una página de donaciones no es un perfil.
+- **`SITE.support`** nuevo en `src/config/site.ts`: `{ buyMeACoffee: "https://buymeacoffee.com/iangeldm" }`. No va en `SITE.social`, porque `SITE.social` alimenta el `sameAs` del JSON-LD (`buildAuthorSchema`) y una página de donaciones no es un perfil.
 - **README**: §2.9.
-- **`.github/FUNDING.yml`** nuevo con `buy_me_a_coffee: iangelmanuel`. Muestra el botón **Sponsor** en la cabecera del repo.
+- **`.github/FUNDING.yml`** nuevo con `buy_me_a_coffee: iangeldm`. Muestra el botón **Sponsor** en la cabecera del repo.
 - **Pie de la landing** (`src/components/site/site-footer.tsx`): un enlace "Invítame un café" con el icono `Coffee` de `lucide-react`, que abre `SITE.support.buyMeACoffee` en otra pestaña (`target="_blank"`, `rel="noopener noreferrer"`). Va en el grupo de enlaces del proyecto (junto a Repositorio), con el mismo estilo, foco y área táctil de los demás. Sale en las páginas públicas, que usan ese pie; el dashboard no cambia.
 - La CSP no cambia: es un enlace, no carga nada de otro origen.
 
@@ -154,7 +154,7 @@ export const SITE = {
   // Apoyo al proyecto (README, FUNDING.yml y pie de la landing). No va en
   // `social`: ese objeto alimenta el `sameAs` del JSON-LD
   support: {
-    buyMeACoffee: "https://buymeacoffee.com/iangelmanuel"
+    buyMeACoffee: "https://buymeacoffee.com/iangeldm"
   }
   // …
 } as const
@@ -162,7 +162,7 @@ export const SITE = {
 
 ```yaml
 # .github/FUNDING.yml
-buy_me_a_coffee: iangelmanuel
+buy_me_a_coffee: iangeldm
 ```
 
 ## Plan de implementación
@@ -193,7 +193,7 @@ buy_me_a_coffee: iangelmanuel
 - [x] El README en GitHub abre con el video demo reproducible inline y, debajo, el póster enlazado a `/#demo`. _(URL `user-attachments` pegada; el póster enlazado a `/#demo` queda debajo.)_
 - [x] El README tiene, en este orden, las secciones de §2, el badge de CI en verde y el badge de versión en `1.0.0`. _(Secciones y badge de versión listos; el badge de CI dice "passing" en `master`.)_
 - [x] La sección `## Recognition` contiene exactamente el badge de XERJ Corpus Hub dado, y la imagen carga.
-- [x] El botón de Buy Me a Coffee del README carga y abre `https://buymeacoffee.com/iangelmanuel`.
+- [x] El botón de Buy Me a Coffee del README carga y abre `https://buymeacoffee.com/iangeldm`.
 - [x] El README no dice `main` ni `0.5.0`, y todo enlace relativo apunta a un archivo que existe.
 - [x] `docs/instalacion.md` existe y contiene todo lo de Supabase, OAuth y variables que salió del README.
 - [x] El repo muestra el botón **Sponsor** con Buy Me a Coffee (`.github/FUNDING.yml`). _(`FUNDING.yml` en `master`; el repo expone el enlace de Buy Me a Coffee en `fundingLinks`.)_

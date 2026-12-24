@@ -63,7 +63,7 @@ export const SITE = {
   // Apoyo al proyecto (README, FUNDING.yml y pie de la landing). No va en
   // `social`: ese objeto alimenta el `sameAs` del JSON-LD
   support: {
-    buyMeACoffee: "https://buymeacoffee.com/iangelmanuel"
+    buyMeACoffee: "https://buymeacoffee.com/iangeldm"
   },
 
   // Espacios Personal y Empresa: el de por defecto y cómo se presentan
