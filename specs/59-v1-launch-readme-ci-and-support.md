@@ -26,7 +26,7 @@ La referencia de forma es el README de `../angel-library` (cabecera centrada con
   - `workflow_dispatch` en `on:`, para poder correrlo a mano desde la pestaña Actions.
   - Se mantiene lo de SPEC 58: `permissions: contents: read`, `concurrency`, `ubuntu-24.04`, Node desde `.nvmrc`, `--frozen-lockfile`, matriz `check` / `eslint` / `"prettier:check"` / `test` y `build` con `needs: [quality, audit]`.
 - Tras el merge, los PR #91, #92 y #93 quedan obsoletos: se cierran con un comentario que apunta al PR de este spec. Los PR de Dependabot de npm abiertos (#71–#78, #94–#98) **no** se integran aquí; con el CI arreglado se reejecutan (`@dependabot rebase`) y se revisan uno por uno después.
-- Badge de estado del CI en el README: `https://github.com/iangelmanuel/tesoro-app/actions/workflows/ci.yml/badge.svg?branch=master`, enlazado a `/actions/workflows/ci.yml`.
+- Badge de estado del CI en el README: `https://github.com/iangeldm/tesoro-app/actions/workflows/ci.yml/badge.svg?branch=master`, enlazado a `/actions/workflows/ci.yml`.
 
 ### 2. README 1.0.0
 

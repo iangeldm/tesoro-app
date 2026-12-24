@@ -8,7 +8,7 @@ https://github.com/user-attachments/assets/44db9668-874c-4d7c-90c8-a9af04c379ea
 
 [<img src="public/videos/demo-poster.webp" alt="Tesoro demo: the Personal workspace summary with the month's money in, money out and balance, and a chart of money in versus money out over the last six months" width="880">](https://tesoro-app-eosin.vercel.app/#demo)
 
-[![CI](https://github.com/iangelmanuel/tesoro-app/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/iangelmanuel/tesoro-app/actions/workflows/ci.yml)
+[![CI](https://github.com/iangeldm/tesoro-app/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/iangeldm/tesoro-app/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/version-1.1.0-10B981)](CHANGELOG.md)
 [![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
@@ -70,7 +70,7 @@ Requirements:
 - A [Supabase](https://supabase.com/dashboard) project (free)
 
 ```bash
-git clone https://github.com/iangelmanuel/tesoro-app.git
+git clone https://github.com/iangeldm/tesoro-app.git
 cd tesoro-app
 cp .env.example .env.local   # add your Supabase keys
 pnpm install
@@ -210,9 +210,9 @@ projects — on one condition: keep the copyright notice that credits
 
 **Angel De La Torre** — Angel DM
 
-- GitHub: [@iangelmanuel](https://github.com/iangelmanuel)
-- LinkedIn: [@iangelmanuel](https://www.linkedin.com/in/iangelmanuel)
-- X: [@iangelmanuel](https://x.com/iangelmanuel)
+- GitHub: [@iangeldm](https://github.com/iangeldm)
+- LinkedIn: [@iangeldm](https://www.linkedin.com/in/iangeldm)
+- X: [@iangeldm](https://x.com/iangeldm)
 - Website: [angeldm.dev](https://angeldm.dev)
 
 ---

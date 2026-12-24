@@ -6,7 +6,7 @@ Thanks for your interest in contributing to this project! 🎉
 
 ### 🐛 Report bugs
 
-- Use the [Issues tab](https://github.com/iangelmanuel/tesoro-app/issues)
+- Use the [Issues tab](https://github.com/iangeldm/tesoro-app/issues)
   with the **Bug report** template
 - Describe the problem clearly and include steps to reproduce it
 - Mention your operating system and browser

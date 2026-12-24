@@ -25,7 +25,7 @@ hardened CI).
 
 Use one of these private channels:
 
-1. **GitHub**: [Report a vulnerability](https://github.com/iangelmanuel/tesoro-app/security/advisories/new)
+1. **GitHub**: [Report a vulnerability](https://github.com/iangeldm/tesoro-app/security/advisories/new)
    (private Security Advisories).
 2. **Email**: [iangelmanuel02@gmail.com](mailto:iangelmanuel02@gmail.com) with
    the subject `SECURITY: [Short description]`.
@@ -155,7 +155,7 @@ _No reports yet — be the first to help us improve!_
 
 - **Maintainer**: Angel De La Torre (Angel DM)
 - **Email**: [iangelmanuel02@gmail.com](mailto:iangelmanuel02@gmail.com)
-- **GitHub**: [@iangelmanuel](https://github.com/iangelmanuel)
+- **GitHub**: [@iangeldm](https://github.com/iangeldm)
 
 For critical vulnerabilities with immediate risk use the subject
 `URGENT SECURITY - [Short description]`.

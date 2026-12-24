@@ -5,7 +5,7 @@
   "description": "Tesoro: gestor y recomendador de finanzas personales y empresariales de código abierto. A partir de los registros del usuario genera gráficas claras, recomendaciones y un score de salud financiera, con espacios separados para Personal y Empresa. Construido con Next.js, React, Tailwind CSS y Supabase.",
   "license": "MIT",
   "packageManager": "pnpm@12.27.0",
-  "homepage": "https://github.com/iangelmanuel/tesoro-app#readme",
+  "homepage": "https://github.com/iangeldm/tesoro-app#readme",
   "keywords": [
     "finanzas-personales",
     "finanzas-empresariales",
@@ -30,10 +30,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/iangelmanuel/tesoro-app.git"
+    "url": "git+https://github.com/iangeldm/tesoro-app.git"
   },
   "bugs": {
-    "url": "https://github.com/iangelmanuel/tesoro-app/issues"
+    "url": "https://github.com/iangeldm/tesoro-app/issues"
   },
   "engines": {
     "node": ">=26.13.0",

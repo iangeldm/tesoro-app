@@ -25,16 +25,16 @@ export const SITE = {
     alias: "Angel DM",
     email: "iangelmanuel02@gmail.com",
     url: "https://angeldm.dev",
-    github: "https://github.com/iangelmanuel"
+    github: "https://github.com/iangeldm"
   },
 
   // Enlaces del repositorio en GitHub
   repository: {
-    url: "https://github.com/iangelmanuel/tesoro-app",
-    issues: "https://github.com/iangelmanuel/tesoro-app/issues",
-    security: "https://github.com/iangelmanuel/tesoro-app/security",
+    url: "https://github.com/iangeldm/tesoro-app",
+    issues: "https://github.com/iangeldm/tesoro-app/issues",
+    security: "https://github.com/iangeldm/tesoro-app/security",
     contributing:
-      "https://github.com/iangelmanuel/tesoro-app/blob/main/CONTRIBUTING.md"
+      "https://github.com/iangeldm/tesoro-app/blob/main/CONTRIBUTING.md"
   },
 
   // URL base (NEXT_PUBLIC_SITE_URL), locale, zona horaria y moneda por defecto
@@ -54,9 +54,9 @@ export const SITE = {
 
   // Perfiles del autor (`sameAs` del JSON-LD y pie de la landing)
   social: {
-    github: "https://github.com/iangelmanuel",
-    linkedin: "https://www.linkedin.com/in/iangelmanuel",
-    x: "https://x.com/iangelmanuel",
+    github: "https://github.com/iangeldm",
+    linkedin: "https://www.linkedin.com/in/iangeldm",
+    x: "https://x.com/iangeldm",
     website: "https://angeldm.dev"
   },
 
@@ -525,8 +525,8 @@ export const SITE = {
     logo: "/brand/logo.png",
 
     ogType: "website" as "website" | "article",
-    twitterAuthor: "@iangelmanuel" as string | null,
-    twitterHandle: "@iangelmanuel" as string | null,
+    twitterAuthor: "@iangeldm" as string | null,
+    twitterHandle: "@iangeldm" as string | null,
     twitterCard: "summary_large_image" as
       "summary" | "summary_large_image" | "app" | "player",
     noindex: false,
