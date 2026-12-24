@@ -39,7 +39,7 @@ Don't report them in a public issue: follow [SECURITY.md](SECURITY.md).
 ### Prerequisites
 
 - **Node.js** ≥ 26.13.0
-- **pnpm** 12.27.0
+- **pnpm** 12.30.0
 - **Git**
 - A [Supabase](https://supabase.com/dashboard) project for development
 
@@ -208,7 +208,7 @@ chore(deps): bump next to 16.4.3
 - **GitHub Issues**: bugs and features
 - **GitHub Discussions**: general questions and ideas
 - **Pull Requests**: code review
-- **Email**: [iangelmanuel02@gmail.com](mailto:iangelmanuel02@gmail.com) for
+- **Email**: [info@verlun.com](mailto:info@verlun.com) for
   urgent matters
 
 ### Code of conduct

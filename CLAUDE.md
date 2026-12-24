@@ -33,8 +33,8 @@ defined, for example the score's factors and weights.
 
 ## Commands
 
-Use pnpm **12.27.0** (`packageManager`) with Node ≥ 26.13.0. If the machine's
-global pnpm is older, prefix `npx -y pnpm@12.27.0`.
+Use pnpm **12.30.0** (`packageManager`) with Node ≥ 26.13.0. If the machine's
+global pnpm is older, prefix `npx -y pnpm@12.30.0`.
 
 ```bash
 pnpm dev              # development server (localhost:3000)

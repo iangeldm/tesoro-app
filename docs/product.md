@@ -127,7 +127,7 @@ SPEC 24:
   "Última actualización", an index with anchors and the body.
 - `SITE.legal[].updatedAt` is changed by hand every time a text changes.
 - The URL is built with `legalHref(slug)`, never by hand.
-- Data controller: Angel De La Torre, a natural person in Colombia.
+- Data controller: Verlun, based in Barranquilla, Colombia (`SITE.company`).
   Framework: Law 1581 of 2012 and Decree 1377 of 2013. Minimum age: 18.
 - `/sign-up` shows under the form "Al crear tu cuenta aceptas los Términos y
   Condiciones y la Política de Privacidad". There's no checkbox and the

@@ -156,6 +156,8 @@ const eslintConfig = defineConfig([
   },
   globalIgnores([
     ".next/**",
+    "playwright-report/**",
+    "test-results/**",
     "out/**",
     "build/**",
     "next-env.d.ts",

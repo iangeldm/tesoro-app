@@ -1,12 +1,10 @@
 <div align="center">
 
+<img src="public/brand/logo-mark.svg" width="112" height="112" alt="Tesoro logo">
+
 # Tesoro
 
 ### Clear personal and business finances, built from your own records
-
-https://github.com/user-attachments/assets/44db9668-874c-4d7c-90c8-a9af04c379ea
-
-[<img src="public/videos/demo-poster.webp" alt="Tesoro demo: the Personal workspace summary with the month's money in, money out and balance, and a chart of money in versus money out over the last six months" width="880">](https://tesoro-app-eosin.vercel.app/#demo)
 
 [![CI](https://github.com/iangeldm/tesoro-app/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/iangeldm/tesoro-app/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/version-1.1.0-10B981)](CHANGELOG.md)
@@ -15,13 +13,19 @@ https://github.com/user-attachments/assets/44db9668-874c-4d7c-90c8-a9af04c379ea
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38B2AC?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)](https://supabase.com/)
-[![MIT License](https://img.shields.io/badge/code-MIT-000000)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-000000)](LICENSE)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-iangeldm-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/iangeldm)
 
 [**Open the app**](https://tesoro-app-eosin.vercel.app) &nbsp;•&nbsp;
 [**Documentation**](docs/architecture.md) &nbsp;•&nbsp;
 [**Installation**](docs/installation.md) &nbsp;•&nbsp;
 [**Changelog**](CHANGELOG.md) &nbsp;•&nbsp;
-[**Contributing**](CONTRIBUTING.md)
+[**Contributing**](CONTRIBUTING.md) &nbsp;•&nbsp;
+[**Support**](#support-the-project)
+
+https://github.com/user-attachments/assets/44db9668-874c-4d7c-90c8-a9af04c379ea
+
+[<img src="public/videos/demo-poster.webp" alt="Tesoro demo: the Personal workspace summary with the month's money in, money out and balance, and a chart of money in versus money out over the last six months" width="880">](https://tesoro-app-eosin.vercel.app/#demo)
 
 </div>
 
@@ -66,7 +70,7 @@ charts with [Recharts](https://recharts.org/) and validation with
 Requirements:
 
 - **Node.js** ≥ 26.13.0
-- **pnpm** 12.27.0 (pinned by the repo via `packageManager`)
+- **pnpm** 12.30.0 (pinned by the repo via `packageManager`)
 - A [Supabase](https://supabase.com/dashboard) project (free)
 
 ```bash
@@ -195,20 +199,21 @@ Tesoro was contributed to the XERJ Corpus Hub.
 
 ## Support the project
 
-If Tesoro is useful to you, you can buy me a coffee or give the repo a star ⭐.
+If Tesoro helps you keep your finances clear, you can buy me a coffee or give
+the repo a star ⭐.
 
-[<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee on Buy Me a Coffee" width="217" height="60">](https://buymeacoffee.com/iangeldm)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20Tesoro-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/iangeldm)
 
 ## License
 
-Code released under the [MIT](LICENSE) license. You can use, copy, modify and
-distribute it for anything you like — personal, educational or commercial
-projects — on one condition: keep the copyright notice that credits
-**Angel De La Torre (Angel DM)** as the original author.
+Code released under the [MIT](LICENSE) license, copyright of
+[Verlun](https://verlun.com). You can use, copy, modify and distribute it for
+anything you like (personal, educational or commercial projects) on one
+condition: keep the copyright notice.
 
 ## Author
 
-**Angel De La Torre** — Angel DM
+**Angel De La Torre**
 
 - GitHub: [@iangeldm](https://github.com/iangeldm)
 - LinkedIn: [@iangeldm](https://www.linkedin.com/in/iangeldm)
@@ -221,6 +226,13 @@ projects — on one condition: keep the copyright notice that credits
 
 If anything in this repo helped you, leave a star ⭐
 
-Made by [Angel DM](https://angeldm.dev)
+A project by [Angel DM](https://angeldm.dev)
+
+<a href="https://verlun.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="public/brand/verlun-signature-dark.svg">
+    <img src="public/brand/verlun-signature-light.svg" width="136" height="48" alt="Developed by Verlun">
+  </picture>
+</a>
 
 </div>

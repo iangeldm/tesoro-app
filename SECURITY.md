@@ -27,7 +27,7 @@ Use one of these private channels:
 
 1. **GitHub**: [Report a vulnerability](https://github.com/iangeldm/tesoro-app/security/advisories/new)
    (private Security Advisories).
-2. **Email**: [iangelmanuel02@gmail.com](mailto:iangelmanuel02@gmail.com) with
+2. **Email**: [info@verlun.com](mailto:info@verlun.com) with
    the subject `SECURITY: [Short description]`.
 
 ### 📋 What to include
@@ -153,8 +153,8 @@ _No reports yet — be the first to help us improve!_
 
 ## Contact
 
-- **Maintainer**: Angel De La Torre (Angel DM)
-- **Email**: [iangelmanuel02@gmail.com](mailto:iangelmanuel02@gmail.com)
+- **Maintainer**: Verlun, by Angel De La Torre (Angel DM)
+- **Email**: [info@verlun.com](mailto:info@verlun.com)
 - **GitHub**: [@iangeldm](https://github.com/iangeldm)
 
 For critical vulnerabilities with immediate risk use the subject

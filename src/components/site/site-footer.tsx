@@ -2,6 +2,7 @@ import type { ComponentType, SVGProps } from "react"
 import Link from "next/link"
 import { CoffeeIcon, GlobeIcon } from "lucide-react"
 import { Logo } from "@/components/brand/logo"
+import { VerlunSignature } from "@/components/brand/verlun-signature"
 import { SITE, legalHref } from "@/config/site"
 import { GitHubIcon, LinkedInIcon, XIcon } from "./social-icons"
 
@@ -117,19 +118,11 @@ export function SiteFooter() {
             © {SITE.info.founded} {SITE.info.name}. Licencia {SITE.info.license}{" "}
             · v{SITE.info.version}
           </p>
-          <p>
-            Hecho por{" "}
-            <a
-              href={SITE.author.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-medium text-foreground underline-offset-4 hover:underline"
-            >
-              {SITE.author.name}
-            </a>
-          </p>
+          <p>{SITE.company.location}</p>
         </div>
       </div>
+
+      <VerlunSignature />
     </footer>
   )
 }

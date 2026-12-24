@@ -8,6 +8,7 @@ import {
   buildApplicationSchema,
   buildAuthorSchema,
   buildMetadata,
+  buildPublisherSchema,
   buildWebsiteSchema
 } from "@/libs/seo"
 import "@/styles/globals.css"
@@ -78,7 +79,8 @@ export default function RootLayout({
           schema={[
             buildApplicationSchema(),
             buildWebsiteSchema(),
-            buildAuthorSchema()
+            buildAuthorSchema(),
+            buildPublisherSchema()
           ]}
         />
         {children}

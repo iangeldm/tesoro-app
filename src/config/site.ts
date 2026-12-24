@@ -19,7 +19,20 @@ export const SITE = {
     openSource: true
   },
 
-  // Autor del proyecto (JSON-LD `Person`, créditos y legales)
+  // Empresa que desarrolla y opera Tesoro: titular de la licencia y
+  // responsable de los datos (legales, JSON-LD `Organization` y pie)
+  company: {
+    name: "Verlun",
+    url: "https://verlun.com",
+    email: "info@verlun.com",
+    location: "Barranquilla, Colombia",
+    social: {
+      instagram: "https://instagram.com/verlunstudio",
+      linkedin: "https://linkedin.com/company/verlunstudio"
+    }
+  },
+
+  // Autor del proyecto (JSON-LD `Person` y créditos)
   author: {
     name: "Angel De La Torre",
     alias: "Angel DM",
@@ -48,8 +61,8 @@ export const SITE = {
 
   // Correos de contacto y de reportes de seguridad
   contact: {
-    email: "iangelmanuel02@gmail.com",
-    securityEmail: "iangelmanuel02@gmail.com"
+    email: "info@verlun.com",
+    securityEmail: "info@verlun.com"
   },
 
   // Perfiles del autor (`sameAs` del JSON-LD y pie de la landing)
@@ -226,12 +239,12 @@ export const SITE = {
     {
       slug: "privacy",
       title: "Política de Privacidad",
-      updatedAt: "2026-11-29"
+      updatedAt: "2026-12-24"
     },
     {
       slug: "terms",
       title: "Términos y Condiciones",
-      updatedAt: "2026-10-31"
+      updatedAt: "2026-12-24"
     }
   ],
 
@@ -508,7 +521,7 @@ export const SITE = {
 
     author: "Angel De La Torre",
     creator: "Angel De La Torre",
-    publisher: "Angel DM",
+    publisher: "Verlun",
 
     url: SITE_URL,
     locale: "es-CO",

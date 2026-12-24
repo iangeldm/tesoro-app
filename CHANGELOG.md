@@ -7,9 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **"Developed by Verlun" signature** (`src/components/brand/verlun-signature.tsx`) as the last row of the public footer, with the official logo as paths, and the same signature in the README.
+- `SITE.company` and an `Organization` JSON-LD (`#publisher`) for Verlun, which publishes Tesoro.
+
 ### Changed
 
-- **Dependencies updated**, only to versions published at least 7 days ago, as in Dependabot: Next.js 16.5, Motion 15, Recharts 3.11, Sentry 11.23, supabase-js 2.120, ESLint 10.16, Prettier 3.10, Playwright 1.65.2 and the rest of minor and patch versions. pnpm goes up to 12.27.0. TypeScript stays on 6.0 because `typescript-eslint` doesn't support 7 yet.
+- **Verlun is now the license holder and the data controller**: `LICENSE`, privacy policy, terms, security policy and contact address (`info@verlun.com`).
+- README reorganized with the structure shared by every project: logo, badges, links, preview, support and author.
+- **Dependencies updated**, only to versions published at least 7 days ago, as in Dependabot: Next.js 16.5.3, Motion 15, Recharts 3.11, Sentry 11.27, supabase-js 2.120, html-to-pdfmake 3, ESLint 10.17, Prettier 3.10, Playwright 1.66 and the rest of minor and patch versions. The deprecated Sentry source map options (`disable`, `deleteSourcemapsAfterUpload`) are replaced by `upload`, `injectDebugIds` and `delete`. pnpm goes up to 12.30.0. TypeScript stays on 6.0 because `typescript-eslint` doesn't support 7 yet.
 
 ### Security
 

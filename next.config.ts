@@ -73,8 +73,9 @@ export default withSentryConfig(nextConfig, {
   project: process.env.SENTRY_PROJECT,
   authToken: process.env.SENTRY_AUTH_TOKEN,
   sourcemaps: {
-    disable: !process.env.SENTRY_AUTH_TOKEN,
-    deleteSourcemapsAfterUpload: true
+    upload: Boolean(process.env.SENTRY_AUTH_TOKEN),
+    injectDebugIds: Boolean(process.env.SENTRY_AUTH_TOKEN),
+    delete: true
   },
   // Errors only: the tracing and Session Replay code stays out of the bundle
   bundleSizeOptimizations: {

@@ -19,8 +19,8 @@ export const PRIVACY: LegalContent = {
           <p>
             El responsable del tratamiento de tus datos en la instancia oficial
             de {SITE.info.name} ({SITE.site.url}) es{" "}
-            <strong>{SITE.author.name}</strong>, persona natural domiciliada en
-            Colombia.
+            <strong>{SITE.company.name}</strong>, con domicilio en{" "}
+            {SITE.company.location}.
           </p>
           <p>
             Para cualquier asunto relacionado con tus datos personales puedes

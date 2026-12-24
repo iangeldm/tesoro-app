@@ -149,6 +149,19 @@ export function buildAuthorSchema(): Record<string, unknown> {
   }
 }
 
+/** JSON-LD `Organization` de la empresa que publica Tesoro (`#publisher`) */
+export function buildPublisherSchema(): Record<string, unknown> {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": entityId("publisher"),
+    name: SITE.company.name,
+    url: SITE.company.url,
+    email: SITE.company.email,
+    sameAs: Object.values(SITE.company.social)
+  }
+}
+
 /** JSON-LD `WebApplication` de Tesoro (`#application`), enlazado al autor */
 export function buildApplicationSchema(): Record<string, unknown> {
   return {
@@ -191,7 +204,7 @@ export function buildWebsiteSchema(): Record<string, unknown> {
     name: SITE.info.name,
     description: SITE.seo.description,
     inLanguage: SITE.seo.locale,
-    publisher: { "@id": entityId("author") }
+    publisher: { "@id": entityId("publisher") }
   }
 }
 
@@ -218,7 +231,7 @@ export function buildVideoSchema(): Record<string, unknown> {
     inLanguage: SITE.seo.locale,
     isFamilyFriendly: true,
     about: { "@id": entityId("application") },
-    publisher: { "@id": entityId("author") }
+    publisher: { "@id": entityId("publisher") }
   }
 }
 

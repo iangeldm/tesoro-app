@@ -15,8 +15,8 @@ export const TERMS: LegalContent = {
           <p>
             Estos términos regulan el uso de la instancia oficial de{" "}
             {SITE.info.name} ({SITE.site.url}), ofrecida por{" "}
-            <strong>{SITE.author.name}</strong>, persona natural domiciliada en
-            Colombia.
+            <strong>{SITE.company.name}</strong>, con domicilio en{" "}
+            {SITE.company.location}.
           </p>
           <p>
             Al crear tu cuenta, con email o con Google o GitHub, aceptas estos
