@@ -1,6 +1,10 @@
-# spec workflow configuration
-#
-# AutoCreateBranch — controls whether /spec-impl creates the git branch automatically.
-#   true  (default) → /spec-impl creates and switches to spec-NN-slug without asking
-#   false           → /spec-impl asks for [y/N] confirmation before creating the branch
-AutoCreateBranch: true
+# SpecFlow configuration (https://github.com/iangeldm/specflow)
+
+# Create a branch (spec-NN-slug) before implementing.
+autoCreateBranch: true
+
+# Continue with the next step without waiting for a review. Each step is committed in both cases.
+autoImplementSteps: false
+
+# When the steps are finished, check the acceptance criteria and mark the spec as implemented.
+autoCheckAcceptanceCriteria: true
